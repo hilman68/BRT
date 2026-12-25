@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday!</title>
+
+  <!-- Meta Preview WhatsApp (Open Graph) -->
+  <meta property="og:title" content="Happy Birthday! 🩷" />
+  <meta property="og:description" content="Ada kartu ucapan kecil buat kamu di hari spesial ini. Klik buat buka ya!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/foto-kamera.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#FFF8F2" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </div>
+
+  <!-- CANVAS KONFETI -->
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- LAYAR PEMBUKA (COVER) -->
+  <section id="cover" class="cover">
+    <div class="cover-content">
+      <h1 class="script-title cover-title">Happy Birthday,<br /> Cut Nurhaliza!</h1>
+
+      <button id="openBtn" class="envelope-btn" aria-label="Buka kartu ucapan">
+        <div class="envelope-wrapper" id="envelopeWrapper">
+          <div class="envelope-letter-peek">For You &#9829;</div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-body"></div>
+          <div class="wax-seal">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+        </div>
+        <span class="tap-text">Tap to open</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- KONTEN UTAMA -->
+  <main id="mainContent" class="main-content hidden">
+
+    <!-- SECTION 1: KALENDER -->
+    <section class="section calendar-section reveal">
+      <p class="eyebrow">A Very Special Day</p>
+
+      <div class="calendar-card">
+        <svg class="star-sticker star-top-left" viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true">
+          <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z"/>
+        </svg>
+        <svg class="star-sticker star-bottom-right" viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+          <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z"/>
+        </svg>
+
+        <h2 class="script-title month-title">Desember 2026</h2>
+
+        <div class="calendar-grid">
+          <div class="day-name">S</div>
+          <div class="day-name">M</div>
+          <div class="day-name">T</div>
+          <div class="day-name">W</div>
+          <div class="day-name">T</div>
+          <div class="day-name">F</div>
+          <div class="day-name">S</div>
+
+          <!-- Offset Desember 2026 mulai Selasa -->
+          <div></div><div></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div>
+          <div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div>
+          <div>13</div><div>14</div><div>15</div><div>16</div><div>17</div><div>18</div><div>19</div>
+          <div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div>
+          <div class="heart-date">
+            <svg class="heart-bg" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span>26</span>
+          </div>
+          <div>27</div><div>28</div><div>29</div><div>30</div><div>31</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: TODAY IS ALL ABOUT YOU & KUE TIUP LILIN -->
+    <section class="section about-section reveal">
+      <h2 class="section-heading">Today is All About You</h2>
+
+      <div class="digicam-frame">
+        <div class="digicam-screen">
+          <img src="assets/foto_8.jpg" alt="Foto spesial ulang tahun" />
+        </div>
+        <div class="digicam-controls">
+          <div class="cam-flash"></div>
+          <div class="cam-wheel">
+            <span></span>
+          </div>
+          <div class="cam-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="notepad-card">
+        <div class="notepad-rings">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p>
+          Hari ini adalah tentang kamu. Selamat bertambah usia dan selamat merayakan
+          semua hal baik yang sudah kamu lewati sampai titik ini.
+        </p>
+        <p>
+          Semoga di umur yang ke 22 ini kamu sehat selalu, hari-harimu
+          dipenuhi tawa, ketenangan, dan hal-hal seru yang bikin kamu makin bahagia.
+        </p>
+      </div>
+
+      <!-- KUE ULANG TAHUN INTERAKTIF -->
+      <div class="cake-widget">
+        <button id="cakeBtn" class="cake-btn" aria-label="Klik untuk meniup lilin">
+          <div class="candle">
+            <div class="smoke" id="candleSmoke"></div>
+            <div class="flame" id="candleFlame"></div>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-body">
+            <span class="cake-drip"></span>
+            <span class="cake-drip"></span>
+            <span class="cake-drip"></span>
+            <span class="cake-drip"></span>
+          </div>
+          <div class="cake-plate"></div>
+        </button>
+        <p class="cake-hint" id="cakeHint">Tap lilinnya buat tiup &amp; make a wish!</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: A LITTLE LETTER (TYPEWRITER) -->
+    <section class="section letter-section plaid-bg reveal" id="letterSection">
+      <h2 class="script-title letter-heading">A Little Letter</h2>
+
+      <div class="open-envelope-box">
+        <div class="letter-paper">
+          <p id="typewriterText" data-text="Aku cuma mau bilang, senang rasanya bisa kenal kamu. Kamu tuh tipe orang yang kehadirannya gampang banget bikin suasana jadi lebih nyaman dan seru. Terima kasih sudah jadi diri kamu yang sekarang."></p>
+          <p class="letter-sign hidden-sign" id="letterSign">Glad I got to know you.</p>
+        </div>
+        <div class="open-envelope-front">
+          <div class="wax-seal seal-small">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Ilustrasi SVG Buket Bunga -->
+        <svg class="sticker sticker-bouquet" viewBox="0 0 64 64" width="54" height="54" aria-hidden="true">
+          <path d="M24 38l8 22 8-22z" fill="#F2C6D6" opacity="0.95"/>
+          <path d="M20 32l12 10 12-10-4-6H24z" fill="#FCE4EC"/>
+          <circle cx="23" cy="23" r="8" fill="#ffffff"/>
+          <circle cx="32" cy="17" r="9" fill="#FFF6F9"/>
+          <circle cx="41" cy="23" r="8" fill="#ffffff"/>
+          <circle cx="23" cy="23" r="3" fill="#D98CA6"/>
+          <circle cx="32" cy="17" r="3.2" fill="#D98CA6"/>
+          <circle cx="41" cy="23" r="3" fill="#D98CA6"/>
+          <path d="M28 45h8" stroke="#C97C97" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+
+        <!-- Ilustrasi SVG Hati Lembut -->
+        <svg class="sticker sticker-heart" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+          <path d="M24 41s-15-9.2-15-20.2C9 14.4 13.8 10 19.2 10c2.9 0 4.8 1.6 4.8 1.6S25.9 10 28.8 10C34.2 10 39 14.4 39 20.8 39 31.8 24 41 24 41z" fill="#EEB3C6" stroke="#FFF8F2" stroke-width="2"/>
+          <path d="M16 18c.8-2.2 2.6-3.4 4.8-3.4" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.8"/>
+        </svg>
+      </div>
+
+      <!-- Ilustrasi SVG Kado & Sparkle -->
+      <div class="svg-ornament-row" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="52" height="52">
+          <rect x="12" y="26" width="40" height="28" rx="4" fill="#F9D5E1"/>
+          <rect x="8" y="18" width="48" height="10" rx="3" fill="#FFF6F9"/>
+          <rect x="29" y="18" width="6" height="36" fill="#D98CA6"/>
+          <path d="M32 18c-5-8-14-6-10 0h10zm0 0c5-8 14-6 10 0H32z" fill="none" stroke="#D98CA6" stroke-width="3" stroke-linejoin="round"/>
+        </svg>
+        <svg viewBox="0 0 64 64" width="44" height="44">
+          <circle cx="32" cy="34" r="18" fill="#F9D5E1"/>
+          <circle cx="19" cy="19" r="7" fill="#F9D5E1"/>
+          <circle cx="45" cy="19" r="7" fill="#F9D5E1"/>
+          <circle cx="19" cy="19" r="3.5" fill="#E8A2B8"/>
+          <circle cx="45" cy="19" r="3.5" fill="#E8A2B8"/>
+          <circle cx="26" cy="32" r="2.2" fill="#4A3742"/>
+          <circle cx="38" cy="32" r="2.2" fill="#4A3742"/>
+          <ellipse cx="32" cy="38" rx="4" ry="3" fill="#E8A2B8"/>
+          <circle cx="32" cy="37" r="1.4" fill="#4A3742"/>
+        </svg>
+      </div>
+
+      <div class="dashed-quote">
+        <span class="quote-badge">+</span>
+        <svg class="quote-star" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z"/>
+        </svg>
+        <p>You deserve all the good things coming your way.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FAVORITE MOMENTS (BULAN PARALLAX & BINTANG JATUH) -->
+    <section class="section moon-section reveal" id="moonSection">
+      <div class="stars-layer" id="starsLayer"></div>
+      <div class="shooting-star s1" aria-hidden="true"></div>
+      <div class="shooting-star s2" aria-hidden="true"></div>
+      <div class="shooting-star s3" aria-hidden="true"></div>
+
+      <h2 class="section-heading moon-heading">Favorite Moments</h2>
+
+      <div class="moon-graphic" id="moonGraphic"></div>
+
+      <div class="polaroid-zigzag">
+        <figure class="polaroid left">
+          <img src="assets/foto_3.jpg" alt="Kenangan 1" />
+        </figure>
+        <figure class="polaroid right">
+          <img src="assets/foto_2.jpg" alt="Kenangan 2" />
+        </figure>
+        <figure class="polaroid left">
+          <img src="assets/foto_5.jpg" alt="Kenangan 3" />
+        </figure>
+        <figure class="polaroid right">
+          <img src="assets/foto_1.jpg" alt="Kenangan 4" />
+        </figure>
+        <figure class="polaroid left">
+          <img src="assets/foto_4.jpg" alt="Kenangan 5" />
+        </figure>
+        <figure class="polaroid right">
+          <img src="assets/foto_6.jpg" alt="Kenangan 4" />
+        </figure>
+        <figure class="polaroid left">
+          <img src="assets/foto_7.jpg" alt="Kenangan 5" />
+        </figure>
+      </div>
+
+      <!-- Ilustrasi SVG Roket -->
+      <div class="rocket-area" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="52" height="52">
+          <path d="M32 6c9 8 12 20 12 30H20c0-10 3-22 12-30z" fill="#FFF6F9"/>
+          <circle cx="32" cy="24" r="5" fill="#E8A2B8" stroke="#4A3742" stroke-width="2"/>
+          <path d="M20 30l-8 10 8-2v-8zm24 0l8 10-8-2v-8z" fill="#E8A2B8"/>
+          <path d="M26 36h12l-6 14-6-14z" fill="#FFD1A9" opacity="0.9"/>
+        </svg>
+      </div>
+      <p class="moon-footer-text">Keep shining and smiling just like that.</p>
+    </section>
+
+    <!-- SECTION 5: MESSAGE FOR YOU -->
+    <section class="section message-section reveal">
+      <h2 class="script-title message-heading">Message for you</h2>
+
+      <!-- Ilustrasi SVG Cangkir Kopi -->
+      <div class="coffee-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="44" height="44">
+          <path d="M24 12c0 4-3 5-3 9m11-9c0 4-3 5-3 9m11-9c0 4-3 5-3 9" stroke="#D8A7B8" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <path d="M16 26h26v14c0 7.2-5.8 13-13 13s-13-5.8-13-13V26z" fill="#FFF6F9"/>
+          <path d="M42 30h4a6 6 0 0 1 0 12h-4" fill="none" stroke="#FFF8F2" stroke-width="3.5"/>
+          <rect x="12" y="52" width="34" height="4" rx="2" fill="#E8A2B8"/>
+        </svg>
+      </div>
+
+      <div class="message-card">
+        <p>
+          Selamat ulang tahun yaa!<br />
+          Di hari yang spesial kamu ini, aku cuma mau ikut mendoakan yang paling baik buat
+          kamu. Senang banget bisa kenal dan punya kesempatan ngobrol sama kamu.
+        </p>
+        <p>
+          Semoga di umur yang baru ini, kamu sehat selalu, panjang umur,
+          dan semua rencana yang lagi kamu perjuangkan bisa berjalan lancar. Dimudahkan
+          setiap langkahnya, serta selalu dikelilingi orang-orang yang tulus sama kamu.
+        </p>
+        <p>
+          Kalau lagi capek atau punya cerita random, jangan sungkan buat cerita yaa. Aku
+          selalu senang dengerin cerita kamu. and I'm waiting for you, everything about you. 
+        </p>
+        <p class="message-end">Have the happiest birthday ever!</p>
+      </div>
+
+      <!-- Ilustrasi SVG Mobil Kecil -->
+      <div class="car-icon" aria-hidden="true">
+        <svg viewBox="0 0 80 44" width="64" height="36">
+          <path d="M12 28l7-12c2-3 5-4 8-4h24c3 0 6 1 8 4l7 12h4a4 4 0 0 1 4 4v4H6v-4a4 4 0 0 1 4-4h2z" fill="#E8A2B8"/>
+          <path d="M22 24l5-8h24l5 8H22z" fill="#FFF5F8"/>
+          <circle cx="22" cy="36" r="6" fill="#4A3742" stroke="#FFF8F2" stroke-width="2"/>
+          <circle cx="58" cy="36" r="6" fill="#4A3742" stroke="#FFF8F2" stroke-width="2"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 6: ONE LAST THING + REPLY WHATSAPP -->
+    <section class="section finale-section reveal">
+      <div class="oval-portrait-wrap">
+        <!-- Ilustrasi SVG Topi Ulang Tahun -->
+        <svg class="party-hat" viewBox="0 0 56 56" width="46" height="46" aria-hidden="true">
+          <path d="M12 46L28 8l16 38H12z" fill="#E8A2B8" stroke="#FFF8F2" stroke-width="2"/>
+          <path d="M18 33l20-6M22 22l12-4" stroke="#FFF8F2" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="28" cy="7" r="4" fill="#FFF6F9"/>
+        </svg>
+        <div class="oval-frame">
+          <img src="assets/foto_9.jpeg" alt="Foto penutup" />
+        </div>
+      </div>
+
+      <h2 class="section-heading finale-heading">One Last Thing</h2>
+
+      <div class="finale-box">
+        <p>
+          Terima kasih sudah jadi alasan kecil yang bikin hari-hari terasa lebih asyik.
+        </p>
+        <p>
+          Always jaga kesehatan dan jangan lupa bahagia hari ini, ya.
+          Sekali lagi, selamat ulang tahun!
+        </p>
+      </div>
+
+      <!-- REPLY LEWAT WHATSAPP -->
+      <div class="wa-reply-card">
+        <p class="wa-title">Mau kirim balasan atau wish kamu?</p>
+        <textarea id="waMessage" rows="2" placeholder="Tulis pesan singkat di sini..."></textarea>
+        <button id="waSendBtn" class="wa-btn">Send a Wish via WhatsApp</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MUSIK OTOMATIS (MP3 LOKAL, TANPA FRAME SPOTIFY) -->
+  <audio id="bgMusic" src="assets/lagu.mp3" loop preload="auto"></audio>
+
+  <button id="musicToggle" class="music-toggle hidden" aria-label="Play atau pause musik">
+    <span id="musicIcon">♫</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
