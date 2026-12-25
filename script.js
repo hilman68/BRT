@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   // ===== KONFIGURASI =====
-  const NOMOR_WA = "625697602283"; // Ganti dengan nomor WhatsApp kamu (format 62...)
+  const NOMOR_WA = "6285697602283"; // Ganti dengan nomor WhatsApp kamu (format 62...)
 
   const openBtn = document.getElementById("openBtn");
   const envelopeWrapper = document.getElementById("envelopeWrapper");
